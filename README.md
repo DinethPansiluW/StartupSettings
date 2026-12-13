@@ -21,17 +21,14 @@ Startup Settings Manager lets you adjust 38 common Windows 10 and Windows 11 set
   <tr>
     <th align="center" width="33%">Presets &amp; Profiles</th>
     <th align="center" width="33%">Gaming &amp; Performance</th>
-    <th align="center" width="33%">Setting Details Popup</th>
   </tr>
   <tr>
     <td align="center"><img src="images/presets-profiles.png" width="270" alt="Presets and Profiles screen" /></td>
     <td align="center"><img src="images/gaming-performance.png" width="270" alt="Gaming and Performance screen" /></td>
-    <td align="center"><img src="images/tweak-details-popup.png" width="270" alt="Setting Details popup window" /></td>
   </tr>
   <tr>
     <td align="center"><sub>Switch profiles and preview pending changes before applying.</sub></td>
     <td align="center"><sub>Tune game priority, mouse behavior, and hardware-checked settings.</sub></td>
-    <td align="center"><sub>Inspect each setting's Windows targets before making changes.</sub></td>
   </tr>
 </table>
 
